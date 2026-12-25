@@ -12,6 +12,15 @@ pnpm test
 Mỗi lượt học bắt đầu từ đầu và không lưu kết quả. Trình duyệt chỉ nhớ hạng bằng
 đang chọn.
 
+## Deploy
+
+```sh
+vercel deploy --prod
+```
+
+Chỉ deploy bằng CLI từ máy đã có đủ video. Push lên GitHub không tự deploy
+(`git.deploymentEnabled` trong `vercel.json`), vì bản build từ git không có video.
+
 ## Data
 
 | File | Nguồn |
@@ -33,12 +42,8 @@ Script tải 120 video (khoảng 600 MB) vào `public/simulations/<số tình hu
 và ghi mốc chấm điểm vào `src/data/simulations.json`. Chạy lại thì bỏ qua file đã
 có.
 
-- Video lấy từ thithulaixe.vn, chỉ để tự học trên máy này. Không đăng lại; git đã
-  bỏ qua các file này.
-- Chưa tải video thì tab Mô phỏng bị khoá. Bản trên Vercel không có video nên
-  cũng khoá. Tải xong thì chạy lại `pnpm dev`.
-- `.vercelignore` phải liệt kê lại các video, vì Vercel CLI vẫn upload file nằm
-  trong `.gitignore`.
+- Video lấy từ thithulaixe.vn. Git bỏ qua các file này vì quá nặng.
+- Chưa tải video thì tab Mô phỏng bị khoá. Tải xong thì chạy lại `pnpm dev`.
 - `window` là khoảng chấm điểm, tính bằng giây của chính video đó, lấy từ
   taplai.com. Khoảng này chia đều thành 5 phần, ứng với 5, 4, 3, 2, 1 điểm.
 - Không dùng mốc của thithulaixe.vn: từ khoảng tình huống 11 trở đi, mốc ở đó

@@ -1,7 +1,7 @@
-# The CLI uploads files that .gitignore leaves out, so they are listed again here.
+# The CLI does not read .gitignore. The simulation videos are left out of this
+# list on purpose: they are not in git but they are deployed.
 node_modules
 dist
 .DS_Store
 .env*
-public/simulations/*.webm
 public/simulations/*.part

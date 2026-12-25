@@ -6,9 +6,8 @@ The videos come from thithulaixe.vn and the windows from taplai.com, which uses
 the same cut of each video. Do not take the windows from thithulaixe.vn: from
 about number 11 on they do not match the danger in the video.
 
-The videos are for private study on this machine: they stay out of git and must
-not be published again. Files that are already complete are skipped, so an
-interrupted run can simply be started again.
+The videos are too large for git, so they stay out of it. Files that are already
+complete are skipped, so an interrupted run can simply be started again.
 """
 
 import json
