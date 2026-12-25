@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+/* Colours follow the theory test software of the road authority: a royal blue
+   banner with yellow lettering, a blue frame, red questions, peach cells. */
+@theme {
+  --font-sans: Arial, Helvetica, sans-serif;
+  --font-title: "Times New Roman", Times, serif;
+
+  --color-banner: #2f33bd;
+  --color-banner-deep: #23268f;
+  --color-banner-ink: #ffe75a;
+  --color-frame: #1b1fe0;
+  --color-question: #cc1f2b;
+  --color-ink: #16161d;
+  --color-muted: #565b70;
+  --color-line: #c3c8dc;
+  --color-desk: #eef1f9;
+  --color-cell: #ffe6cf;
+  --color-right: #bdf0bf;
+  --color-right-ink: #14682a;
+  --color-wrong: #ffb4b4;
+  --color-wrong-ink: #a3141f;
+}
+
+@layer base {
+  body {
+    background: var(--color-desk);
+    color: var(--color-ink);
+  }
+
+  button {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-frame);
+    outline-offset: 2px;
+  }
+}

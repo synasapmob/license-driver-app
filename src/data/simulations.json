@@ -1,0 +1,722 @@
+[
+ {
+  "id": 1,
+  "chapter": 1,
+  "title": "Người đi bộ sang đường bị khuất sau xe tải",
+  "window": [10.427, 13.34]
+ },
+ {
+  "id": 2,
+  "chapter": 1,
+  "title": "Người đi bộ vượt đèn đỏ sang đường",
+  "window": [17.915, 20.333]
+ },
+ {
+  "id": 3,
+  "chapter": 1,
+  "title": "Xe phía trước phanh gấp để tránh xe buýt đang dừng tại bến xe buýt",
+  "window": [15.076, 18.24]
+ },
+ {
+  "id": 4,
+  "chapter": 1,
+  "title": "Xe con từ đường nhánh đi nhanh ra tại ngã ba không có đèn tín hiệu giao thông",
+  "window": [10.727, 15.689]
+ },
+ {
+  "id": 5,
+  "chapter": 1,
+  "title": "Xe máy đang đi thẳng, đột ngột rẽ trái sang đường trước đầu xe bạn",
+  "window": [12.397, 16.673]
+ },
+ {
+  "id": 6,
+  "chapter": 1,
+  "title": "Xe buýt lấn làn để vượt tại ngã ba",
+  "window": [13.171, 16.643]
+ },
+ {
+  "id": 7,
+  "chapter": 1,
+  "title": "Xe phía trước phanh gấp tránh người đi bộ vượt đèn đỏ sang đường",
+  "window": [10.536, 15.186]
+ },
+ {
+  "id": 8,
+  "chapter": 1,
+  "title": "Xe đạp bất ngờ đi ra từ đường nhánh tại ngã ba",
+  "window": [10.506, 13.65]
+ },
+ {
+  "id": 9,
+  "chapter": 1,
+  "title": "Xe ô tô làn đường đối diện lấn làn vượt xe tải đang dừng đỗ tại khu vực đông đúc",
+  "window": [8.341, 11.28]
+ },
+ {
+  "id": 10,
+  "chapter": 1,
+  "title": "Xe ô tô bất ngờ đi nhanh ra từ đường nhánh bên trái tại ngã ba",
+  "window": [11.983, 16.532]
+ },
+ {
+  "id": 11,
+  "chapter": 1,
+  "title": "Xe bồn bê-tông từ đường nhánh lấn làn để rẽ tại ngã ba không có đèn giao thông có nhiều xe đang dừng đỗ",
+  "window": [10.182, 17.92]
+ },
+ {
+  "id": 12,
+  "chapter": 1,
+  "title": "Xe mô-tô lấn làn vượt ẩu nguy hiểm tại giao lộ",
+  "window": [13.793, 16.31]
+ },
+ {
+  "id": 13,
+  "chapter": 1,
+  "title": "Người đi xe đạp từ vỉa hè bất ngờ đi xuống đường để sang đường",
+  "window": [11.291, 13.837]
+ },
+ {
+  "id": 14,
+  "chapter": 1,
+  "title": "Tình huống nguy hiểm khi gặp xe tải lớn đi qua hầm chui dân sinh",
+  "window": [14.045, 17.987]
+ },
+ {
+  "id": 15,
+  "chapter": 1,
+  "title": "Xe phía trước phanh gấp để tránh xe chuyển làn rẽ trái tại ngã ba",
+  "window": [13.056, 15.813]
+ },
+ {
+  "id": 16,
+  "chapter": 1,
+  "title": "Xe ô tô từ đường nhánh bên trái bất ngờ đi nhanh ra có nguy cơ va chạm với xe bạn",
+  "window": [11.012, 14.055]
+ },
+ {
+  "id": 17,
+  "chapter": 1,
+  "title": "Xe buýt lấn làn đường vượt ẩu tại ngã tư có đèn giao thông",
+  "window": [8.314, 10.998]
+ },
+ {
+  "id": 18,
+  "chapter": 1,
+  "title": "Gặp tài xế xe đang dừng đỗ ven đường đột ngột mở cửa xe",
+  "window": [11.322, 14.865]
+ },
+ {
+  "id": 19,
+  "chapter": 1,
+  "title": "Tài xế xe dừng bên đường đang mở cửa xe",
+  "window": [12.455, 15.509]
+ },
+ {
+  "id": 20,
+  "chapter": 1,
+  "title": "Tài xế xe đang đỗ ven đường đi ra mở cửa xe tại khu vực đường hẹp",
+  "window": [18.559, 22.284]
+ },
+ {
+  "id": 21,
+  "chapter": 1,
+  "title": "Xe ô tô phía dừng lại và lùi vào nơi đỗ tại khu vực đường hẹp",
+  "window": [13.387, 16.94]
+ },
+ {
+  "id": 22,
+  "chapter": 1,
+  "title": "Gặp xe ô tô từ đường nhánh bên phải tại ngã ba đi ra với tốc độ nhanh",
+  "window": [13.15, 16.383]
+ },
+ {
+  "id": 23,
+  "chapter": 1,
+  "title": "Xe ô tô đối diện lấn làn vượt xe đang có tín hiệu dừng khẩn cấp",
+  "window": [15.058, 18.052]
+ },
+ {
+  "id": 24,
+  "chapter": 1,
+  "title": "Xe tải lớn ở làn đối diện lấn làn vượt xe đang thu gom rác",
+  "window": [13.673, 16.804]
+ },
+ {
+  "id": 25,
+  "chapter": 1,
+  "title": "Xe ô tô khách bất ngờ đi ra từ nơi đỗ tại đường hẹp",
+  "window": [10.682, 17.069]
+ },
+ {
+  "id": 26,
+  "chapter": 1,
+  "title": "Tránh xe tại khu vực công trình sửa đường xuất hiện sau khúc cua",
+  "window": [12.723, 17.64]
+ },
+ {
+  "id": 27,
+  "chapter": 1,
+  "title": "Xe khách bật đèn cảnh báo dừng giữa ngã tư để đón khách",
+  "window": [14.349, 17.526]
+ },
+ {
+  "id": 28,
+  "chapter": 1,
+  "title": "Xe ô tô phía trước đang đi, đột ngột phanh gấp khi gặp vũng nước trên đường",
+  "window": [12.106, 15.905]
+ },
+ {
+  "id": 29,
+  "chapter": 1,
+  "title": "Trời mưa, ô tô phía trước phanh gấp để tránh xe mô-tô tạt đầu khi gặp chướng ngại vật",
+  "window": [12.178, 15.859]
+ },
+ {
+  "id": 30,
+  "chapter": 2,
+  "title": "Đường nông thôn, xe đi gặp đàn bò đang đứng trên đường",
+  "window": [10.688, 15.416]
+ },
+ {
+  "id": 31,
+  "chapter": 2,
+  "title": "Đường nông thôn, gặp đàn bò đi từ dưới vệ đường băng qua đường",
+  "window": [9.665, 14.931]
+ },
+ {
+  "id": 32,
+  "chapter": 2,
+  "title": "Người đi bộ băng qua đường lúc chập tối ngay trước xe bạn",
+  "window": [11.66, 15.777]
+ },
+ {
+  "id": 33,
+  "chapter": 2,
+  "title": "Học sinh đi ra đường tại khu vực gần trường học",
+  "window": [12.517, 15.855]
+ },
+ {
+  "id": 34,
+  "chapter": 2,
+  "title": "Gặp xe khách tại đoạn đường cong vào cua chiếm hết làn đường tại khu vực đường hẹp",
+  "window": [8.519, 12.984]
+ },
+ {
+  "id": 35,
+  "chapter": 2,
+  "title": "Xe khách phía trước đột ngột phanh giảm tốc độ tránh xe đối diện tại đoạn đường cong",
+  "window": [6.345, 9.774]
+ },
+ {
+  "id": 36,
+  "chapter": 2,
+  "title": "Đường nông thôn, xuất hiện xe máy đi ra từ ngõ bên phải",
+  "window": [16.705, 19.3]
+ },
+ {
+  "id": 37,
+  "chapter": 2,
+  "title": "Đường nông thôn, nhóm xe đạp đi ra từ ngõ bên phải",
+  "window": [17.655, 20.693]
+ },
+ {
+  "id": 38,
+  "chapter": 2,
+  "title": "Ban đêm xe ô tô tải ngược chiều bật đèn chiếu xa làm 2 xe máy phía trước giảm tốc độ",
+  "window": [11.34, 14.669]
+ },
+ {
+  "id": 39,
+  "chapter": 2,
+  "title": "Xe tải từ đường nhánh nhập làn nguy hiểm",
+  "window": [15.049, 18.349]
+ },
+ {
+  "id": 40,
+  "chapter": 2,
+  "title": "Gần cổng làng, phía sau có xe mô-tô lấn làn để vượt xe ô tô đang dừng đỗ",
+  "window": [9.594, 13.685]
+ },
+ {
+  "id": 41,
+  "chapter": 2,
+  "title": "Xe con làn đối diện rẽ nhanh cắt qua đầu xe bạn tại ngã ba",
+  "window": [12.817, 14.802]
+ },
+ {
+  "id": 42,
+  "chapter": 2,
+  "title": "Tại ngã tư, đèn xanh, xe bạn bắt đầu di chuyển có xe mô-tô rẽ cắt ngang qua đầu xe bạn",
+  "window": [10.88, 14.085]
+ },
+ {
+  "id": 43,
+  "chapter": 2,
+  "title": "Trời mưa, xe con giảm nhanh tốc độ để tránh xe tải chuyển làn đột ngột tránh chướng ngại vật phía trước",
+  "window": [9.697, 13.776]
+ },
+ {
+  "id": 44,
+  "chapter": 3,
+  "title": "Phía sau làn phải có xe con vượt lên và chuyển làn cắt ngang nguy hiểm trước mặt xe bạn",
+  "window": [8.012, 12.263]
+ },
+ {
+  "id": 45,
+  "chapter": 3,
+  "title": "Xe tải ở làn phải vượt lên và đột ngột chuyển làn sang làn giữa làm xe phía trước phải phanh gấp",
+  "window": [13, 16.089]
+ },
+ {
+  "id": 46,
+  "chapter": 3,
+  "title": "Xe ô tô con ở làn bên trái vượt lên và chuyển làn phải cắt qua nguy hiểm trước đầu xe bạn để rẽ ra đường gom",
+  "window": [20.162, 23.583]
+ },
+ {
+  "id": 47,
+  "chapter": 3,
+  "title": "Xe cấp cứu xin đường, xe con bên trái tăng tốc vượt lên và chuyển làn cắt qua đầu xe bạn",
+  "window": [17.942, 21.493]
+ },
+ {
+  "id": 48,
+  "chapter": 3,
+  "title": "Xe bạn có tín hiệu để chuyển làn trái thì có xe phía sau nháy pha liên tục để vượt",
+  "window": [8.2, 10.913]
+ },
+ {
+  "id": 49,
+  "chapter": 3,
+  "title": "Ô tô phía trước phanh gấp do có xe tải tạt sang đột ngột vì gặp chướng ngại vật",
+  "window": [10.259, 14.768]
+ },
+ {
+  "id": 50,
+  "chapter": 3,
+  "title": "Xe tải phía trước làn phải đột ngột tăng tốc và chuyển sang làn giữa làm xe con phía trước phanh gấp",
+  "window": [11.965, 16.481]
+ },
+ {
+  "id": 51,
+  "chapter": 3,
+  "title": "Xe tải bật đèn cảnh báo đi ngược đường ở làn bên phải cao tốc",
+  "window": [12.304, 17.463]
+ },
+ {
+  "id": 52,
+  "chapter": 3,
+  "title": "Qua đoạn đường cong đột nhiên có xe tải đi lùi trong làn khẩn cấp",
+  "window": [15.991, 19.77]
+ },
+ {
+  "id": 53,
+  "chapter": 3,
+  "title": "Trên đường cao tốc ban đêm, đột nhiên có xe tải đi chiều ngược lại ở làn khẩn cấp",
+  "window": [16.526, 20.554]
+ },
+ {
+  "id": 54,
+  "chapter": 3,
+  "title": "Xe tải từ đường nhánh nhập vào cao tốc với tốc độ cao",
+  "window": [12.677, 17.079]
+ },
+ {
+  "id": 55,
+  "chapter": 3,
+  "title": "Cao tốc, xe tải đột ngột giảm tốc và chuyển sang làn xe bạn do gặp xe đang gặp sự cố trên đường",
+  "window": [10.741, 14.841]
+ },
+ {
+  "id": 56,
+  "chapter": 3,
+  "title": "Xe con đang dừng ở làn khẩn cấp xi nhan nhập làn trước xe bạn",
+  "window": [10.695, 13.574]
+ },
+ {
+  "id": 57,
+  "chapter": 3,
+  "title": "Xe con phía trước giảm tốc độ và chuyển sang làn xe bạn do gặp đoạn đường đang sửa chữa phía trước",
+  "window": [23.932, 31.013]
+ },
+ {
+  "id": 58,
+  "chapter": 3,
+  "title": "Xe tải phía trước giảm tốc độ, chuyển sang làn giữa do gặp đoạn đường đang sửa chữa phía trước",
+  "window": [17.684, 22.633]
+ },
+ {
+  "id": 59,
+  "chapter": 3,
+  "title": "Xe container đang đi từ làn trái chuyển ra đường nhánh cắt qua làn đường xe bạn",
+  "window": [20.28, 23.669]
+ },
+ {
+  "id": 60,
+  "chapter": 3,
+  "title": "Xe 16 chỗ từ làn đường khẩn cấp đi ra vào làn xe bạn",
+  "window": [11.225, 15.211]
+ },
+ {
+  "id": 61,
+  "chapter": 3,
+  "title": "Xe con từ đường nhánh nhập làn nguy hiểm cắt qua đầu xe bạn",
+  "window": [20.02, 25.032]
+ },
+ {
+  "id": 62,
+  "chapter": 3,
+  "title": "Xe con đi ngược chiều nguy hiểm tại làn đường tốc độ cao nhất trên cao tốc",
+  "window": [19.125, 23.419]
+ },
+ {
+  "id": 63,
+  "chapter": 3,
+  "title": "Đàn gia súc từ bên đường đi ra cắt qua làn đường xe bạn tại khu vực cao tốc bị hỏng hộ lan",
+  "window": [7.767, 12.022]
+ },
+ {
+  "id": 64,
+  "chapter": 4,
+  "title": "Phía đường cong xuất hiện xe tải đi đối diện làm xe khách phía trước giảm tốc độ đột ngột",
+  "window": [13.314, 17.502]
+ },
+ {
+  "id": 65,
+  "chapter": 4,
+  "title": "Đường đèo dốc ban đêm gần đoạn đường cong, đột ngột tại khúc cua có xe khách lấn làn vượt xe tải lớn",
+  "window": [20.217, 25.219]
+ },
+ {
+  "id": 66,
+  "chapter": 4,
+  "title": "Đi phía sau xe tải chở vật liệu không được chằng buộc cẩn thận",
+  "window": [12.773, 16.56]
+ },
+ {
+  "id": 67,
+  "chapter": 4,
+  "title": "Xe ô tô phía trước phanh gấp do có động vật hoang dã đứng ven đường",
+  "window": [16.069, 20.387]
+ },
+ {
+  "id": 68,
+  "chapter": 4,
+  "title": "Đường núi, sương mù, có đàn bò đứng sát đường ngay sau đoạn đường cong",
+  "window": [14.211, 17.595]
+ },
+ {
+  "id": 69,
+  "chapter": 4,
+  "title": "Xe con vào cua lấn làn nguy hiểm va chạm với xe ngược chiều trên đường đồi núi",
+  "window": [17.995, 20.374]
+ },
+ {
+  "id": 70,
+  "chapter": 4,
+  "title": "Xe khách lấn làn vượt xe container ngay tại khúc cua trên đường núi",
+  "window": [30.931, 35.743]
+ },
+ {
+  "id": 71,
+  "chapter": 4,
+  "title": "Đường núi, trời mưa, xe phía trước đột ngột dừng lại vì hỏng máy",
+  "window": [15.495, 19.92]
+ },
+ {
+  "id": 72,
+  "chapter": 4,
+  "title": "Xe tải lấn làn đường xe bạn để vượt các xe khác trên đường núi thời tiết sương mù",
+  "window": [18.538, 23.177]
+ },
+ {
+  "id": 73,
+  "chapter": 4,
+  "title": "Xe con lấn làn xe bạn để vượt xe tải trên đường núi ngay tại đoạn đường quanh co",
+  "window": [18.298, 21.342]
+ },
+ {
+  "id": 74,
+  "chapter": 5,
+  "title": "Xe ô tô phía trước phanh gấp để tránh đoàn xe đạp từ đường nhánh đi ra",
+  "window": [14.287, 18.738]
+ },
+ {
+  "id": 75,
+  "chapter": 5,
+  "title": "Trẻ em đột ngột lao ra để nhặt quả bóng bị lăn ra đường",
+  "window": [8.292, 11.483]
+ },
+ {
+  "id": 76,
+  "chapter": 5,
+  "title": "Em bé đột ngột chạy ra đường",
+  "window": [9.649, 13.292]
+ },
+ {
+  "id": 77,
+  "chapter": 5,
+  "title": "Xe con từ làn phải (khuất tầm nhìn) cắt ngang qua các xe đang đi thẳng để sang đường",
+  "window": [9.477, 13.449]
+ },
+ {
+  "id": 78,
+  "chapter": 5,
+  "title": "Đèn vừa chuyển xanh, đột ngột xe mô-tô làn trái phía trước cố vượt đèn đỏ cắt qua trước đầu xe",
+  "window": [14.652, 17.675]
+ },
+ {
+  "id": 79,
+  "chapter": 5,
+  "title": "Xe mô-tô đi ra từ đường nhánh nguy hiểm phía sau xe buýt vừa đi qua",
+  "window": [12.756, 15.686]
+ },
+ {
+  "id": 80,
+  "chapter": 5,
+  "title": "Xe mô tô vượt lên đột ngột giảm tốc và chuyển sang làn xe bạn để tránh chướng ngại vật trên đường",
+  "window": [9.718, 12.581]
+ },
+ {
+  "id": 81,
+  "chapter": 5,
+  "title": "Xe bán tải từ đường bên kia quay đầu đột ngột lấn làn xe bạn",
+  "window": [18.472, 21.841]
+ },
+ {
+  "id": 82,
+  "chapter": 5,
+  "title": "Xe tải lớn ở làn đường ngược chiều lấn làn xe bạn để vượt qua xe buýt",
+  "window": [9.752, 14.959]
+ },
+ {
+  "id": 83,
+  "chapter": 5,
+  "title": "Xuất hiện gia súc từ vệ đường đi ra đường quốc lộ ngay trước mặt xe bạn",
+  "window": [10.643, 13.662]
+ },
+ {
+  "id": 84,
+  "chapter": 5,
+  "title": "Xe con phía trước giảm tốc đột ngột và chuyển làn để tránh xe buýt đang dừng",
+  "window": [12.615, 16.492]
+ },
+ {
+  "id": 85,
+  "chapter": 5,
+  "title": "Khúc gỗ trên xe tải phía trước bị rơi xuống do xe phanh gấp",
+  "window": [19.464, 21.933]
+ },
+ {
+  "id": 86,
+  "chapter": 5,
+  "title": "Xe con đi phía trước giảm tốc và chuyển làn đột ngột để tránh chướng ngại vật",
+  "window": [7.64, 12.041]
+ },
+ {
+  "id": 87,
+  "chapter": 5,
+  "title": "Đi qua chỗ giao cắt với đường sắt ban đêm, không có đèn tín hiệu, phía sau xe con, đột nhiên có tàu đi tới",
+  "window": [6.69, 11.59]
+ },
+ {
+  "id": 88,
+  "chapter": 5,
+  "title": "Xe mô-tô phanh và chuyển làn để tránh xe buýt vào trả khách",
+  "window": [14.61, 17.446]
+ },
+ {
+  "id": 89,
+  "chapter": 5,
+  "title": "Xe đạp từ bên kia đường đối diện băng qua đường không quan sát trước mặt xe bạn",
+  "window": [11.811, 15.596]
+ },
+ {
+  "id": 90,
+  "chapter": 5,
+  "title": "Xe bán tải phía trước giảm tốc độ và chuyển làn khẩn cấp để tránh xe mô-tô đi ngược chiều",
+  "window": [9.905, 14.028]
+ },
+ {
+  "id": 91,
+  "chapter": 6,
+  "title": "Xe ô tô Innova lùi trên cao tốc Hà Nội - Thái Nguyên",
+  "window": [9.045, 13.69]
+ },
+ {
+  "id": 92,
+  "chapter": 6,
+  "title": "Xe mô-tô lấn làn vượt ẩu trên đường núi, va chạm với xe khách đi ngược chiều",
+  "window": [8.398, 11.863]
+ },
+ {
+  "id": 93,
+  "chapter": 6,
+  "title": "Xe con từ làn trong cùng bên trái lấn làn vượt ẩu để đi ra đường nhánh, va chạm với xe tải",
+  "window": [16.479, 19.808]
+ },
+ {
+  "id": 94,
+  "chapter": 6,
+  "title": "Tai nạn liên hoàn giữa 3 xe khách do đâm vào xe đang dừng đỗ để sửa chữa",
+  "window": [20.488, 24.716]
+ },
+ {
+  "id": 95,
+  "chapter": 6,
+  "title": "Tài xế giật mình đánh lái gấp đâm vào dải phân cách, xe đổ vào đám đông làm 5 người thiệt mạng",
+  "window": [8.714, 13.669]
+ },
+ {
+  "id": 96,
+  "chapter": 6,
+  "title": "Xe container không làm chủ tốc độ đâm trực diện vào xe ô tô con đang dừng chờ đèn đỏ",
+  "window": [20.636, 24.137]
+ },
+ {
+  "id": 97,
+  "chapter": 6,
+  "title": "Xe khách vào cua tốc độ cao, lấn sang đường ngược chiều va chạm với xe đi chiều ngược lại",
+  "window": [22.281, 25.214]
+ },
+ {
+  "id": 98,
+  "chapter": 6,
+  "title": "Đèo Prenn: xe khách mất lái đâm vào người điều tiết giao thông và xe khách đi ngược chiều",
+  "window": [16.846, 20.792]
+ },
+ {
+  "id": 99,
+  "chapter": 6,
+  "title": "Hầm Hải Vân: xe kéo rơ moóc mất lái lấn làn đâm trực diện xe tải đi ngược chiều",
+  "window": [19.499, 22.73]
+ },
+ {
+  "id": 100,
+  "chapter": 6,
+  "title": "Xe ô tô con qua đường sắt tại Nam Định không chú ý va chạm với tàu hỏa",
+  "window": [11.219, 14.446]
+ },
+ {
+  "id": 101,
+  "chapter": 6,
+  "title": "Xe ô tô 16 chỗ rẽ trái qua đường sắt không chú ý va chạm với tàu hỏa",
+  "window": [14.945, 17.461]
+ },
+ {
+  "id": 102,
+  "chapter": 6,
+  "title": "Xe khách va chạm với xe cứu hỏa đi ngược chiều tại nút giao Pháp Vân",
+  "window": [15.27, 19.044]
+ },
+ {
+  "id": 103,
+  "chapter": 6,
+  "title": "Đột nhiên có xe từ làn đối diện đi ngược chiều va chạm với xe con",
+  "window": [19.527, 22.802]
+ },
+ {
+  "id": 104,
+  "chapter": 6,
+  "title": "Ngã tư Hàng Xanh: lái xe có nồng độ cồn, không làm chủ tốc độ, đâm vào loạt xe dừng chờ đèn đỏ",
+  "window": [22.3, 24.991]
+ },
+ {
+  "id": 105,
+  "chapter": 6,
+  "title": "Xe khách 45 chỗ đâm vào xe đầu kéo kéo rơ moóc chở máy ủi đi từ đường tránh ra, tai nạn thảm khốc",
+  "window": [13.788, 16.329]
+ },
+ {
+  "id": 106,
+  "chapter": 6,
+  "title": "Xe khách 48 chỗ thiếu kỹ năng, không thông thuộc địa hình lao xuống vực tại Kon Tum",
+  "window": [19.411, 22.844]
+ },
+ {
+  "id": 107,
+  "chapter": 6,
+  "title": "Xe khách lấn làn vượt xe tải, đâm trực diện vào xe khách đi ngược chiều gây tai nạn liên hoàn 3 xe",
+  "window": [15.051, 18.14]
+ },
+ {
+  "id": 108,
+  "chapter": 6,
+  "title": "Trời mưa, đường trơn; xe tải vào cua không làm chủ tốc độ đâm vào xe ben đi ngược chiều",
+  "window": [22.995, 25.441]
+ },
+ {
+  "id": 109,
+  "chapter": 6,
+  "title": "Xe 16 chỗ từ đường nhánh khuất tầm nhìn rẽ vào đường chính, bị xe sơ-mi rơ-moóc đâm (Ngã ba Nà Phặc - Bắc Kạn)",
+  "window": [12.362, 15.69]
+ },
+ {
+  "id": 110,
+  "chapter": 6,
+  "title": "Xe container bất ngờ tông loạt phương tiện đang dừng đèn đỏ tại QL1, nút giao Mỹ Phước - Tân Vạn (Bình Dương)",
+  "window": [12.205, 15.449]
+ },
+ {
+  "id": 111,
+  "chapter": 6,
+  "title": "Xe khách lấn làn vượt xe tải chỗ đường cong, đâm vào xe khách đi ngược chiều (km1791+400, ĐHCM, Đắk Lắk)",
+  "window": [11.565, 14.885]
+ },
+ {
+  "id": 112,
+  "chapter": 6,
+  "title": "Xe khách 16 chỗ vượt ẩu va chạm xe đầu kéo và xe khách đang xuống dốc, tai nạn liên hoàn (km12+400, TP. Huế)",
+  "window": [7.257, 11.387]
+ },
+ {
+  "id": 113,
+  "chapter": 6,
+  "title": "Đèn chuyển xanh, xe con cố vượt từ đường giao bên trái sang làm va chạm với xe con",
+  "window": [16.891, 20.134]
+ },
+ {
+  "id": 114,
+  "chapter": 6,
+  "title": "Ô tô 7 chỗ trên cầu treo hẹp ban đêm va chạm xe máy rồi rơi xuống sông (Thanh Chương, Nghệ An)",
+  "window": [12.154, 16.53]
+ },
+ {
+  "id": 115,
+  "chapter": 6,
+  "title": "Xe con phanh gấp tránh xe máy từ ngõ lao ra, xe khách không làm chủ tốc độ đâm trực diện",
+  "window": [11.997, 16.092]
+ },
+ {
+  "id": 116,
+  "chapter": 6,
+  "title": "Phía trước đá lở đột ngột rơi xuống (Đồng Văn, Hà Giang)",
+  "window": [10.56, 15.326]
+ },
+ {
+  "id": 117,
+  "chapter": 6,
+  "title": "Xe con phanh gấp tránh xe máy từ ngõ lao ra, xe khách không làm chủ tốc độ đâm trực diện",
+  "window": [10.937, 13.596]
+ },
+ {
+  "id": 118,
+  "chapter": 6,
+  "title": "Xe 16 chỗ rẽ không quan sát, không làm chủ tốc độ đâm vào xe bán tải đang lùi",
+  "window": [10.619, 15.673]
+ },
+ {
+  "id": 119,
+  "chapter": 6,
+  "title": "Xe khách không giữ khoảng cách an toàn, xử lý không kịp va chạm với xe tải đang dừng đỗ",
+  "window": [11.921, 14.762]
+ },
+ {
+  "id": 120,
+  "chapter": 6,
+  "title": "Xe tải mất lái lao vào chợ dân sinh và va chạm với các xe đi phía trước",
+  "window": [13.733, 16.589]
+ }
+]
