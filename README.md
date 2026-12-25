@@ -37,6 +37,8 @@ có.
   bỏ qua các file này.
 - Chưa tải video thì tab Mô phỏng bị khoá. Bản trên Vercel không có video nên
   cũng khoá. Tải xong thì chạy lại `pnpm dev`.
+- `.vercelignore` phải liệt kê lại các video, vì Vercel CLI vẫn upload file nằm
+  trong `.gitignore`.
 - `window` là khoảng chấm điểm, tính bằng giây của chính video đó, lấy từ
   taplai.com. Khoảng này chia đều thành 5 phần, ứng với 5, 4, 3, 2, 1 điểm.
 - Không dùng mốc của thithulaixe.vn: từ khoảng tình huống 11 trở đi, mốc ở đó

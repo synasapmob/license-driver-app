@@ -1,0 +1,7 @@
+# The CLI uploads files that .gitignore leaves out, so they are listed again here.
+node_modules
+dist
+.DS_Store
+.env*
+public/simulations/*.webm
+public/simulations/*.part
