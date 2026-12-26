@@ -2,11 +2,14 @@ import { useEffect, useEffectEvent, useState } from "react";
 import { Navigate, useNavigate, useParams, useSearchParams } from "react-router";
 
 import { Button } from "../../components/button";
+import { Countdown } from "../../components/countdown";
+import { Flex } from "../../components/layout";
 import { resultCell } from "../../components/result-cell";
 import { confirmHandIn, EXAM_SLUG } from "../../lib/exam";
 import { newSeed } from "../../lib/shuffle";
 import { type Attempt, MAX_SCORE } from "./score";
 import {
+  EXAM_MINUTES,
   findSimulationSection,
   RANDOM_SLUG,
   type Simulation,
@@ -45,6 +48,7 @@ function SimulationSession({ section }: SimulationSessionProps) {
   const [index, setIndex] = useState(0);
   const [replays, setReplays] = useState(0);
   const [finished, setFinished] = useState(false);
+  const [timedOut, setTimedOut] = useState(false);
   const sourceOf = usePrefetch(all);
 
   const simulation = simulations[index];
@@ -60,6 +64,16 @@ function SimulationSession({ section }: SimulationSessionProps) {
     setAttempts({});
     setIndex(0);
     setFinished(false);
+  };
+
+  const handIn = () => {
+    // One without a press scores nothing, as in the real test.
+    setAttempts(
+      Object.fromEntries(
+        simulations.map(({ id }) => [id, attempts[id] ?? { score: 0 }]),
+      ),
+    );
+    setFinished(true);
   };
 
   const goTo = (position: number) => {
@@ -149,9 +163,25 @@ function SimulationSession({ section }: SimulationSessionProps) {
             {title}
           </h1>
 
-          <p className="tabular-nums">
-            Đã làm {done.length}/{simulations.length}
-          </p>
+          <Flex className="items-center justify-between gap-3">
+            <p className="tabular-nums">
+              Đã làm {done.length}/{simulations.length}
+            </p>
+
+            {!graded && (
+              <Countdown
+                minutes={EXAM_MINUTES}
+                onEnd={() => {
+                  setTimedOut(true);
+                  handIn();
+                }}
+              />
+            )}
+          </Flex>
+
+          {timedOut && (
+            <p className="font-bold text-question">Hết giờ, app đã tự nộp bài.</p>
+          )}
         </header>
 
         <div className="grid max-h-72 min-h-0 flex-1 auto-rows-min grid-cols-2 gap-1.5 overflow-y-auto p-1 lg:max-h-none">
@@ -184,15 +214,7 @@ function SimulationSession({ section }: SimulationSessionProps) {
           tone="primary"
           onClick={() => {
             if (!graded) {
-              if (confirmHandIn(simulations.length - done.length)) {
-                // One without a press scores nothing, as in the real test.
-                setAttempts(
-                  Object.fromEntries(
-                    simulations.map(({ id }) => [id, attempts[id] ?? { score: 0 }]),
-                  ),
-                );
-                setFinished(true);
-              }
+              if (confirmHandIn(simulations.length - done.length)) handIn();
 
               return;
             }

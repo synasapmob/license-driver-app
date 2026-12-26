@@ -82,5 +82,7 @@ App không báo đậu hay rớt. Mức đạt để tham khảo:
 - Lý thuyết: A1 đạt từ 21/25 câu, B đạt từ 27/30 câu, không được sai câu điểm liệt.
 - Mô phỏng: 10 tình huống, đạt từ 35/50 điểm.
 
-Chưa có đồng hồ đếm giờ (A1 19 phút, B 20 phút). Cần tra thêm thời gian và điểm
-đạt khi thêm hạng khác.
+Đồng hồ đếm ngược: lý thuyết A1 19 phút, B 20 phút, mô phỏng 10 phút. Hết giờ thì
+app tự nộp bài.
+
+Cần tra thêm thời gian và điểm đạt khi thêm hạng khác.

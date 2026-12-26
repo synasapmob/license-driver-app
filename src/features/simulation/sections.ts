@@ -21,6 +21,8 @@ export interface SimulationSection {
 
 export const RANDOM_SLUG = "ngau-nhien";
 export const RANDOM_SIZE = 10;
+/** Time for a mock exam. The ten longest videos take under seven minutes. */
+export const EXAM_MINUTES = 10;
 
 export const simulations = simulationData as Simulation[];
 export const playable = simulations.filter(({ window }) => window);

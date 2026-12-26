@@ -2,6 +2,7 @@ import { useEffect, useEffectEvent, useState } from "react";
 import { Navigate, useNavigate, useParams, useSearchParams } from "react-router";
 
 import { Button } from "../../components/button";
+import { Countdown } from "../../components/countdown";
 import { Flex } from "../../components/layout";
 import { confirmHandIn, EXAM_SLUG } from "../../lib/exam";
 import type { Licence } from "../../lib/licence";
@@ -54,6 +55,7 @@ function TheorySession({ licence, section }: TheorySessionProps) {
   const [answers, setAnswers] = useState<Record<number, number>>({});
   const [index, setIndex] = useState(0);
   const [finished, setFinished] = useState(false);
+  const [timedOut, setTimedOut] = useState(false);
 
   const question = questions[index];
   const answered = questions.filter(({ id }) => answers[id]);
@@ -172,11 +174,27 @@ function TheorySession({ licence, section }: TheorySessionProps) {
             {title}
           </h1>
 
-          <p className="tabular-nums">
-            Đã làm {answered.length}/{questions.length}
-            {graded &&
-              `, đúng ${answered.length - wrong.length}, sai ${wrong.length}`}
-          </p>
+          <Flex className="items-center justify-between gap-3">
+            <p className="tabular-nums">
+              Đã làm {answered.length}/{questions.length}
+              {graded &&
+                `, đúng ${answered.length - wrong.length}, sai ${wrong.length}`}
+            </p>
+
+            {!graded && (
+              <Countdown
+                minutes={licence.minutes}
+                onEnd={() => {
+                  setTimedOut(true);
+                  setFinished(true);
+                }}
+              />
+            )}
+          </Flex>
+
+          {timedOut && (
+            <p className="font-bold text-question">Hết giờ, app đã tự nộp bài.</p>
+          )}
         </header>
 
         <AnswerGrid

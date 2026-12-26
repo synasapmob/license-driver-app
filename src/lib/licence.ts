@@ -14,6 +14,8 @@ export interface Licence {
   paper: { chapters: number[]; count: number }[];
   /** Right answers a paper needs. A wrong critical question fails it anyway. */
   passMark: number;
+  /** Time for a paper. */
+  minutes: number;
   hasSimulation: boolean;
 }
 
@@ -34,6 +36,7 @@ export const licences: Licence[] = [
       { chapters: [6], count: 6 },
     ],
     passMark: 21,
+    minutes: 19,
     hasSimulation: false,
   },
   {
@@ -51,6 +54,7 @@ export const licences: Licence[] = [
       { chapters: [6], count: 9 },
     ],
     passMark: 27,
+    minutes: 20,
     hasSimulation: __HAS_VIDEOS__,
   },
 ];
